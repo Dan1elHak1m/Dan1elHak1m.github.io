@@ -2,7 +2,7 @@
 
 Personal portfolio website of **Daniel Hakim bin Rosli**, showcasing projects across web development, data analysis, and software engineering, along with direct links to live demos and source repositories.
 
-🔗 **Live Portfolio:** https://dan1elhak1m.github.io  
+🔗 **Live Portfolio:** https://dan1elhak1m.github.io](https://dan1elhak1mgithubio.vercel.app/  
 💻 **GitHub:** https://github.com/Dan1elHak1m
 
 ---
