@@ -1,29 +1,40 @@
-# Daniel Hakim bin Rosli: Portfolio
+# Daniel Hakim bin Rosli — Developer Portfolio
 
-Static portfolio site (HTML, CSS, JavaScript). No build step. It reads my public repositories from the GitHub API and shows a **Live demo** button for each project that has a website.
+Personal portfolio website of **Daniel Hakim bin Rosli**, showcasing projects across web development, data analysis, and software engineering, along with direct links to live demos and source repositories.
 
-## How live links are found
-For every featured project (see `js/config.js`) the site uses, in order:
-1. `live` in `config.js`
-2. the repository's **Website** field on GitHub (About ▸ gear icon)
-3. GitHub Pages (`https://dan1elhak1m.github.io/<repo>/`) if Pages is on
+🔗 **Live Portfolio:** https://dan1elhak1m.github.io  
+💻 **GitHub:** https://github.com/Dan1elHak1m
 
-## Deploy on GitHub Pages (cmd)
-1. On GitHub create a **public** repo named exactly `Dan1elHak1m.github.io` (no README).
-2. In cmd, inside this folder:
-```
-git init
-git add .
-git commit -m "Add portfolio"
-git branch -M main
-git remote add origin https://github.com/Dan1elHak1m/Dan1elHak1m.github.io.git
-git push -u origin main
-```
-3. Repo ▸ Settings ▸ Pages ▸ Source: **Deploy from a branch** ▸ `main` / `/ (root)` ▸ Save.
-4. After 1 to 2 minutes the site is live at **https://dan1elhak1m.github.io**
+---
 
-## Update later
-Edit `js/config.js`, then `git add .`, `git commit -m "Update"`, `git push`.
+## About This Site
 
-## Alternative: Vercel or Netlify
-Import the repo, framework "Other", no build command, output directory `.`.
+This is a lightweight, zero-build static website built with **HTML, CSS, and JavaScript**. It features a light/dark theme toggle, responsive mobile layout, featured project cards, and a live repository list pulled from the GitHub API that automatically highlights projects with live links.
+
+---
+
+## Featured Projects & Live Demos
+
+- **Masjid Nurul Iman Website** — Community masjid web app featuring prayer times with countdown, announcements, gallery, location, infaq details, and a BM/English toggle.  
+  - **Live Demo:** https://dencool101.pythonanywhere.com/
+- **Malaysia Cost-of-Living Tracker** — Python and SQL time-series analysis of Malaysian fuel prices and CPI inflation, generating charts and a `FINDINGS.md` summary.
+- **Wage Explorer** — Interactive exploration of wage and cost-of-living trends.
+- **HRMS & MenuHub** — Full-stack/web projects built and demonstrated via code, screenshots, and project notes.
+
+*(Availability of live demos vs. source code varies by project depending on hosting and deployment status.)*
+
+---
+
+## Project Structure
+
+- `index.html` — Main portfolio layout and sections
+- `css/` — Theme styles (light/dark mode) and responsive layout
+- `js/config.js` — Featured project definitions and live URLs
+- `assets/` — Project visuals, icons, and CV file
+
+---
+
+## Contact & Links
+
+- **GitHub:** https://github.com/Dan1elHak1m
+- **Live Site:** https://dan1elhak1m.github.io
