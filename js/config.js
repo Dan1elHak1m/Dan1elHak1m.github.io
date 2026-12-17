@@ -15,6 +15,15 @@ window.PORTFOLIO = {
 
   featured: [
     {
+      title: 'Masjid Nurul Iman website',
+      repo: 'masjid-website',
+      aliases: ['masjid-website', 'masjid', 'masjid-nurul-iman', 'nurul-iman', 'masjid-web'],
+      live: 'https://dencool101.pythonanywhere.com/',
+      blurb: 'A bilingual (Bahasa Malaysia / English) website for a mosque in Yan, Kedah: prayer times with a countdown to the next prayer, announcements, management, photo gallery, location map and donation (infaq) information.',
+      tags: ['Python', 'Bilingual BM / EN', 'Responsive', 'PythonAnywhere'],
+      art: 'masjid',
+    },
+    {
       title: 'HRMS: HR Management System',
       repo: 'hrms',
       aliases: ['hrms', 'hr-management-system', 'laravel-hrms', 'hr-system'],
